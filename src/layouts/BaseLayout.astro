@@ -100,6 +100,15 @@ const logoUrl = '/MFRC%20Logo.jpg';
     {layoutSchema && (
       <script type="application/ld+json" set:html={JSON.stringify(layoutSchema)} />
     )}
+
+    <!-- Google Analytics 4 -- MFRC's own property, not TLS/SandiaGEO's. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-SD1DX5Z74E"></script>
+    <script is:inline>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() { dataLayer.push(arguments); }
+      gtag('js', new Date());
+      gtag('config', 'G-SD1DX5Z74E');
+    </script>
   </head>
   <body class={hub ? 'hub-layout' : 'article-layout'}>
     <SiteHeader />
